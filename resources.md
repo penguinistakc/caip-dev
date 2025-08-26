@@ -31,3 +31,9 @@ Links to documentation for the libraries used in this course.
 - [*`matplotlib`*](https://matplotlib.org/) (<https://matplotlib.org/>) Python data visualization library (one of many, but is used in this course)
 - [*`seaborn`*](https://seaborn.pydata.org/) - (<https://seaborn.pydata.org/>): Based on `matplotlib`, `seaborn` provides a high-level interface for creating statistical data visualizations. Used extensively in this course.
 - [*Jupyter Notebook Documentation*](https://docs.jupyter.org/en/latest/) (<https://docs.jupyter.org/en/latest/>). Documentation for the latest version of `jupyter notebook` (v 7.x). The UI of the latest version is significantly different from the UI of the early version used in the course. The following link (<https://jupyter-notebook.readthedocs.io/en/v6.5.4/>) is for a slightly newer version than the one installed for the course, but has the same user interface and menu options.
+
+## Bonus Resources
+
+- [My End to End Pipeline Using Scikit-Learn, Pandas, and MLFlow](https://medium.com/@connect.hashblock/my-end-to-end-ml-pipeline-using-scikit-learn-pandas-and-mlflow-41bdfa7e8e96?sk=v2%2Fad7bf61e-b634-49eb-b005-bc1b5c460cc4) (<https://medium.com/@connect.hashblock/my-end-to-end-ml-pipeline-using-scikit-learn-pandas-and-mlflow-41bdfa7e8e96?sk=v2%2Fad7bf61e-b634-49eb-b005-bc1b5c460cc4>): A Medium.com article detailing an example machine learning pipeline. This course is about specific types of ML algorithms and how they work. This article introduces you to how an ML model is put together in *production*.
+
+- [StatQuest with Josh Starmer](https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw) (<https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw>): A YouTube channel on statistics, machine learning, data science, and AI. Thanks to Matt Butzer for the recommendation!
