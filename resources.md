@@ -1,7 +1,8 @@
 # Resources for Certified AI Practitioner Course
 
-Version 1.0  
-8/21/2025
+Version 1.1
+
+8/26/2025
 
 A curated list of resources that will be useful with this course.  
 
